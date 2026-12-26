@@ -6,18 +6,23 @@
 
 [Português](README.md) | **English**
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7aa2f7?style=for-the-badge)](https://www.linkedin.com/in/gabriel-costa-dtg/)
+<!-- To enable, replace the address and move the line out of the comment
+[![Email](https://img.shields.io/badge/Email-bb9af7?style=for-the-badge&logo=gmail&logoColor=1a1b27)](mailto:YOUR_EMAIL)
+[![Reading](https://img.shields.io/badge/Reading-9ece6a?style=for-the-badge)](YOUR_LINK)
+-->
+
 </div>
 
 ## About me
 
-I study Information Systems at the State University of Goiás (UEG), Brazil, and start my fifth semester in 2027. My research interests are machine learning, data science and data engineering.
+Hi! I'm Gabriel, an Information Systems student at the State University of Goiás (UEG), in Brazil.
 
-I did a small research project on **federated learning**, as part of a professor's teaching project, and presented it at my program's symposium.
+I'm very interested in mathematics, so getting into data was only natural. Right now I'm learning the concepts behind data engineering and machine learning, and I'm also interested in data science.
 
-## Currently learning
+At university, I did a small research project on federated learning, a way to train models without having to gather everyone's data in one place, and presented it at my program's symposium. It was an uncommon way in: I wasn't that familiar with conventional machine learning yet, so I ended up learning about both at the same time.
 
-- Data engineering concepts
-- Machine learning concepts
+Random fact: I'm a big fan of Philip K. Dick, and I love books that experiment with language and with how a story is told.
 
 ## Tech stack
 
@@ -28,25 +33,8 @@ I did a small research project on **federated learning**, as part of a professor
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-1a1b27?style=for-the-badge&logo=apacheairflow&logoColor=9ece6a)
 ![Linux](https://img.shields.io/badge/Linux-1a1b27?style=for-the-badge&logo=linux&logoColor=c0caf5)
 
-## Reading
-
-I read fiction, technical books, philosophy, history and manga. I'm a big fan of Philip K. Dick, and I love books written in unusual ways.
-
-<!-- Reading profile: replace YOUR_LINK and delete the comment markers
-[My reading profile](YOUR_LINK)
--->
-
-## GitHub
-
 <div align="center">
 
 <img alt="GitHub contributions and streak" src="https://streak-stats.demolab.com?user=NullGab&theme=tokyonight&hide_border=true" />
 
 </div>
-
-## Contact
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7aa2f7?style=for-the-badge)](https://www.linkedin.com/in/gabriel-costa-dtg/)
-<!-- Email: replace YOUR_EMAIL and take this line out of the comment
-[![Email](https://img.shields.io/badge/Email-bb9af7?style=for-the-badge&logo=gmail&logoColor=1a1b27)](mailto:YOUR_EMAIL)
--->

@@ -6,18 +6,23 @@
 
 **Português** | [English](README.en.md)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7aa2f7?style=for-the-badge)](https://www.linkedin.com/in/gabriel-costa-dtg/)
+<!-- Para ativar, troque o endereço e tire a linha de dentro do comentário
+[![E-mail](https://img.shields.io/badge/E--mail-bb9af7?style=for-the-badge&logo=gmail&logoColor=1a1b27)](mailto:SEU_EMAIL)
+[![Leituras](https://img.shields.io/badge/Leituras-9ece6a?style=for-the-badge)](SEU_LINK)
+-->
+
 </div>
 
 ## Sobre mim
 
-Estudo Sistemas de Informação na Universidade Estadual de Goiás (UEG) e entro no 5º semestre em 2027. Meu interesse em pesquisa está em machine learning, ciência de dados e engenharia de dados.
+Oi! Sou o Gabriel, estudante de Sistemas de Informação na Universidade Estadual de Goiás (UEG).
 
-Fiz uma pequena pesquisa sobre **aprendizado federado**, dentro do projeto de ensino de um professor, e a apresentei no simpósio do curso.
+Gosto muito de matemática, então chegar na área de dados foi natural. Hoje estou aprendendo os conceitos de engenharia de dados e de machine learning, e também me interesso por ciência de dados.
 
-## Estudando agora
+Na universidade, fiz uma pequena pesquisa sobre aprendizado federado, uma forma de treinar modelos sem precisar juntar os dados de todo mundo em um lugar só, e a apresentei no simpósio do curso. Foi uma porta de entrada incomum: eu ainda não tinha muita familiaridade com o machine learning convencional, então acabei aprendendo sobre os dois ao mesmo tempo.
 
-- Conceitos de engenharia de dados
-- Conceitos de machine learning
+Fato aleatório: sou muito fã de Philip K. Dick e adoro livros que fazem experimentos com a linguagem e com a forma de contar a história.
 
 ## Tecnologias
 
@@ -28,25 +33,8 @@ Fiz uma pequena pesquisa sobre **aprendizado federado**, dentro do projeto de en
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-1a1b27?style=for-the-badge&logo=apacheairflow&logoColor=9ece6a)
 ![Linux](https://img.shields.io/badge/Linux-1a1b27?style=for-the-badge&logo=linux&logoColor=c0caf5)
 
-## Leitura
-
-Leio ficção, livros técnicos, filosofia, história e mangás. Sou muito fã de Philip K. Dick e adoro livros escritos de formas incomuns.
-
-<!-- Perfil de leitura: troque SEU_LINK e apague as marcas de comentário
-[Meu perfil de leitura](SEU_LINK)
--->
-
-## GitHub
-
 <div align="center">
 
 <img alt="Contribuições e sequência no GitHub" src="https://streak-stats.demolab.com?user=NullGab&theme=tokyonight&hide_border=true&locale=pt_BR" />
 
 </div>
-
-## Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7aa2f7?style=for-the-badge)](https://www.linkedin.com/in/gabriel-costa-dtg/)
-<!-- E-mail: troque SEU_EMAIL e tire esta linha do comentário
-[![E-mail](https://img.shields.io/badge/E--mail-bb9af7?style=for-the-badge&logo=gmail&logoColor=1a1b27)](mailto:SEU_EMAIL)
--->
