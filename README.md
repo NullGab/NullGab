@@ -14,8 +14,6 @@ Estudo Sistemas de Informação na Universidade Estadual de Goiás (UEG) e entro
 
 Fiz uma pequena pesquisa sobre **aprendizado federado**, dentro do projeto de ensino de um professor, e a apresentei no simpósio do curso.
 
-Nas horas livres, gosto de ler.
-
 ## Estudando agora
 
 - Conceitos de engenharia de dados
@@ -29,6 +27,14 @@ Nas horas livres, gosto de ler.
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-1a1b27?style=for-the-badge&logo=apachespark&logoColor=e0af68)
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-1a1b27?style=for-the-badge&logo=apacheairflow&logoColor=9ece6a)
 ![Linux](https://img.shields.io/badge/Linux-1a1b27?style=for-the-badge&logo=linux&logoColor=c0caf5)
+
+## Leitura
+
+Leio ficção, livros técnicos, filosofia, história e mangás. Sou muito fã de Philip K. Dick e adoro livros escritos de formas incomuns.
+
+<!-- Perfil de leitura: troque SEU_LINK e apague as marcas de comentário
+[Meu perfil de leitura](SEU_LINK)
+-->
 
 ## GitHub
 

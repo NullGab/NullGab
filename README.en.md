@@ -14,8 +14,6 @@ I study Information Systems at the State University of Goiás (UEG), Brazil, and
 
 I did a small research project on **federated learning**, as part of a professor's teaching project, and presented it at my program's symposium.
 
-In my free time, I like to read.
-
 ## Currently learning
 
 - Data engineering concepts
@@ -29,6 +27,14 @@ In my free time, I like to read.
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-1a1b27?style=for-the-badge&logo=apachespark&logoColor=e0af68)
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-1a1b27?style=for-the-badge&logo=apacheairflow&logoColor=9ece6a)
 ![Linux](https://img.shields.io/badge/Linux-1a1b27?style=for-the-badge&logo=linux&logoColor=c0caf5)
+
+## Reading
+
+I read fiction, technical books, philosophy, history and manga. I'm a big fan of Philip K. Dick, and I love books written in unusual ways.
+
+<!-- Reading profile: replace YOUR_LINK and delete the comment markers
+[My reading profile](YOUR_LINK)
+-->
 
 ## GitHub
 
