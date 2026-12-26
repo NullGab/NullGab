@@ -2,7 +2,7 @@
 
 <img width="100%" alt="Gabriel" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=180&section=header&text=Gabriel&fontColor=c0caf5&fontSize=56&fontAlignY=36&animation=fadeIn" />
 
-<img alt="Sistemas de Informação na UEG. Engenharia de dados, ciência de dados e machine learning." src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=1000&color=7AA2F7&center=true&vCenter=true&width=640&lines=Sistemas+de+Informa%C3%A7%C3%A3o+na+UEG;Engenharia+de+dados;Ci%C3%AAncia+de+dados;Machine+learning" />
+<img alt="Sistemas de Informação (UEG). Engenharia de dados, ciência de dados e machine learning." src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=1000&color=7AA2F7&center=true&vCenter=true&width=640&lines=Sistemas+de+Informa%C3%A7%C3%A3o+na+UEG;Engenharia+de+dados;Ci%C3%AAncia+de+dados;Machine+learning" />
 
 **Português** | [English](README.en.md)
 
@@ -20,7 +20,6 @@ Oi! Sou o Gabriel, estudante de Sistemas de Informação na Universidade Estadua
 
 Gosto muito de matemática, então chegar na área de dados foi natural. Hoje estou aprendendo os conceitos de engenharia de dados e de machine learning, e também me interesso por ciência de dados.
 
-Na universidade, fiz uma pequena pesquisa sobre aprendizado federado, uma forma de treinar modelos sem precisar juntar os dados de todo mundo em um lugar só, e a apresentei no simpósio do curso. Foi uma porta de entrada incomum: eu ainda não tinha muita familiaridade com o machine learning convencional, então acabei aprendendo sobre os dois ao mesmo tempo.
 
 Fato aleatório: sou muito fã de Philip K. Dick e adoro livros que fazem experimentos com a linguagem e com a forma de contar a história.
 

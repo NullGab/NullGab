@@ -20,7 +20,6 @@ Hi! I'm Gabriel, an Information Systems student at the State University of Goiá
 
 I'm very interested in mathematics, so getting into data was only natural. Right now I'm learning the concepts behind data engineering and machine learning, and I'm also interested in data science.
 
-At university, I did a small research project on federated learning, a way to train models without having to gather everyone's data in one place, and presented it at my program's symposium. It was an uncommon way in: I wasn't that familiar with conventional machine learning yet, so I ended up learning about both at the same time.
 
 Random fact: I'm a big fan of Philip K. Dick, and I love books that experiment with language and with how a story is told.
 
